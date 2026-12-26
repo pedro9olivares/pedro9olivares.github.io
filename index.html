@@ -3,29 +3,42 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Under construction...</title>
-    <style>
-      body {
-        margin: 0;
-        min-height: 100vh;
-        display: grid;
-        place-items: center;
-        background: #fff;
-        color: #222;
-        font-family: system-ui, sans-serif;
-      }
-
-      h1 {
-        margin: 1rem;
-        font-size: clamp(1.5rem, 5vw, 2.5rem);
-        font-weight: 500;
-        text-align: center;
-      }
-    </style>
+    <title>Pedro Olivares Sánchez</title>
+    <script src="theme.js"></script>
+    <link rel="stylesheet" href="styles.css?v=7">
   </head>
-  <body>
-    <main>
-      <h1>Under construction...</h1>
+  <body class="home-page">
+    <header class="site-header">
+      <nav class="section-nav" aria-label="Site sections">
+        <ul>
+          <li><a href="index.html" aria-current="page"><span>Home</span></a></li>
+          <li class="section-nav-wide"><a href="papers-and-talks.html"><span>Papers &amp; Talks</span></a></li>
+          <li><a href="lean.html"><span>Lean</span></a></li>
+          <li><a href="courses.html"><span>Courses</span></a></li>
+          <li><a href="visualizers.html"><span>Visualizers</span></a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Dark mode" hidden></button>
+    </header>
+    <main class="page">
+      <div class="profile">
+        <div class="profile-placeholder" aria-hidden="true"></div>
+        <h1>Pedro Olivares Sánchez</h1>
+        <div class="profile-intro">
+          <p>
+            I earned B.S. degrees in applied mathematics and computer engineering from ITAM.
+            I’m an AI analyst at Oxford Immune Algorithmics (Algocyte), and I teach graduate-level data science
+            and machine learning at Colegio de Matemáticas Bourbaki.
+            I co-founded <a href="https://www.linkedin.com/company/hacklabitam">HackLab</a> at ITAM
+            (now the <a href="https://www.instagram.com/centrociberseguridaditam/">Cybersecurity Center</a>).
+          </p>
+        </div>
+      </div>
     </main>
+    <footer class="profile-links">
+      <a href="mailto:pedro9olivares@gmail.com">pedro9olivares@gmail.com</a>
+      <a href="https://github.com/pedro9olivares">GitHub</a>
+      <a href="https://www.linkedin.com/in/pedro9olivares">LinkedIn</a>
+    </footer>
   </body>
 </html>

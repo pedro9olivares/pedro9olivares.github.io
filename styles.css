@@ -281,15 +281,15 @@ h1 {
   background: #0b1020;
 }
 
-.visualizer-card-preview iframe {
+.visualizer-card-preview img {
   position: absolute;
-  inset: -100px auto auto 0;
-  inline-size: 200%;
-  block-size: 300%;
-  border: 0;
+  inset-block-start: -64.6%;
+  inset-inline-start: -63.1%;
+  display: block;
+  inline-size: 673.8%;
+  block-size: auto;
+  max-inline-size: none;
   pointer-events: none;
-  transform: scale(0.5);
-  transform-origin: top left;
 }
 
 .visualizer-card-content {
@@ -316,22 +316,21 @@ h1 {
 @media (max-width: 35rem) {
   .visualizer-card {
     grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
-    min-block-size: 13rem;
+    min-block-size: 0;
   }
 
-  .visualizer-card-preview iframe {
-    inset: -150px auto auto 0;
-    inline-size: 250%;
-    transform: scale(0.4);
+  .visualizer-card-preview {
+    align-self: center;
+    aspect-ratio: 336 / 350;
   }
 
   .visualizer-card-content {
-    padding: 0.875rem;
+    padding: 0.75rem;
   }
 
   .visualizer-card p {
-    font-size: 0.875rem;
-    line-height: 1.45;
+    font-size: 0.8125rem;
+    line-height: 1.35;
   }
 }
 

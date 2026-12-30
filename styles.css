@@ -313,6 +313,28 @@ h1 {
   color: var(--muted);
 }
 
+@media (max-width: 35rem) {
+  .visualizer-card {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    min-block-size: 13rem;
+  }
+
+  .visualizer-card-preview iframe {
+    inset: -150px auto auto 0;
+    inline-size: 250%;
+    transform: scale(0.4);
+  }
+
+  .visualizer-card-content {
+    padding: 0.875rem;
+  }
+
+  .visualizer-card p {
+    font-size: 0.875rem;
+    line-height: 1.45;
+  }
+}
+
 .work-section h2,
 .course-year > h3 {
   font-size: 1.25rem;

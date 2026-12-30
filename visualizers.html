@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Visualizers | Pedro Olivares Sánchez</title>
     <script src="theme.js"></script>
-    <link rel="stylesheet" href="styles.css?v=6">
+    <link rel="stylesheet" href="styles.css?v=9">
   </head>
   <body>
     <header class="site-header">
@@ -15,13 +15,29 @@
           <li class="section-nav-wide"><a href="papers-and-talks.html"><span>Papers &amp; Talks</span></a></li>
           <li><a href="lean.html"><span>Lean</span></a></li>
           <li><a href="courses.html"><span>Courses</span></a></li>
-          <li><a href="visualizers.html"><span>Visualizers</span></a></li>
+          <li><a href="visualizers.html" aria-current="page"><span>Visualizers</span></a></li>
         </ul>
       </nav>
       <button class="theme-toggle" type="button" aria-label="Dark mode" hidden></button>
     </header>
     <main class="page">
-      <h1>Under construction...</h1>
+      <h1>Visualizers</h1>
+      <section class="visualizer-list" aria-label="Available visualizers">
+        <a class="visualizer-card" href="visualizers/knots2gauss-3d.html">
+          <div class="visualizer-card-preview" aria-hidden="true">
+            <iframe
+              src="visualizers/knots2gauss-3d.html"
+              title=""
+              tabindex="-1"
+              loading="lazy"
+              sandbox="allow-scripts"></iframe>
+          </div>
+          <div class="visualizer-card-content">
+            <h2>Knots2Gauss</h2>
+            <p>Watch how Gauss diagrams emerge from Knots in 3D</p>
+          </div>
+        </a>
+      </section>
     </main>
   </body>
 </html>

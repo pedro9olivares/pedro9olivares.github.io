@@ -123,6 +123,19 @@ a {
   margin: clamp(3rem, 6.25vw, 6rem) auto 4rem;
 }
 
+.section-page {
+  margin-block-start: clamp(1.625rem, 3.75vw, 2.5rem);
+}
+
+.visually-hidden {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 h1,
 h2,
 h3,
@@ -248,15 +261,11 @@ h1 {
 }
 
 .work-intro {
-  margin: 0.875rem 0 0;
+  margin: 0.875rem 1rem 0;
   color: var(--muted);
 }
 
-.work-section {
-  margin-block-start: clamp(1.75rem, 4vw, 2.5rem);
-}
-
-.visualizer-list {
+.work-section + .work-section {
   margin-block-start: clamp(1.75rem, 4vw, 2.5rem);
 }
 
@@ -278,18 +287,21 @@ h1 {
   min-inline-size: 0;
   overflow: hidden;
   border-inline-end: 1px solid var(--line);
-  background: #0b1020;
+  background: #0c101f;
 }
 
 .visualizer-card-preview img {
   position: absolute;
-  inset-block-start: -64.6%;
+  inset-block-start: 50%;
   inset-inline-start: -63.1%;
   display: block;
   inline-size: 673.8%;
   block-size: auto;
   max-inline-size: none;
+  /* Crop inside the light card border baked into the screenshot. */
+  clip-path: inset(22.7% 75.95% 43.5% 9.6% round 1.2% 0 0 1.2% / 2.7% 0 0 2.7%);
   pointer-events: none;
+  transform: translateY(-39.6%);
 }
 
 .visualizer-card-content {
